@@ -35,4 +35,11 @@ This can be seen by dropdown.
 
 # Color label
 
-#FFFF00 ?
+`#00AC7F`  is a color label
+
+But, on issue and pull request only...
+
+source
+```
+`#00AC7F`  is a color label
+```
